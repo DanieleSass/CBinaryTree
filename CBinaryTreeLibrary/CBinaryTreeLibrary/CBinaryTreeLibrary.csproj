@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="CQueueLibrary">
+      <HintPath>..\..\CQueueLibrary\CQueueLibrary\bin\Debug\net8.0\CQueueLibrary.dll</HintPath>
+    </Reference>
+    <Reference Include="CStackLibrary">
+      <HintPath>..\..\CStackLibrary\CStackLibrary\bin\Debug\net8.0\CStackLibrary.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

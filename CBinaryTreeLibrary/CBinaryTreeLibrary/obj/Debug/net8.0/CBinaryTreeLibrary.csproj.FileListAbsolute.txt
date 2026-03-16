@@ -1,0 +1,17 @@
+D:\Strutture Dati\Librerie\CBinaryTreeLibrary\CBinaryTreeLibrary\bin\Debug\net8.0\CBinaryTreeLibrary.deps.json
+D:\Strutture Dati\Librerie\CBinaryTreeLibrary\CBinaryTreeLibrary\bin\Debug\net8.0\CBinaryTreeLibrary.dll
+D:\Strutture Dati\Librerie\CBinaryTreeLibrary\CBinaryTreeLibrary\bin\Debug\net8.0\CBinaryTreeLibrary.pdb
+D:\Strutture Dati\Librerie\CBinaryTreeLibrary\CBinaryTreeLibrary\bin\Debug\net8.0\CQueueLibrary.dll
+D:\Strutture Dati\Librerie\CBinaryTreeLibrary\CBinaryTreeLibrary\bin\Debug\net8.0\CStackLibrary.dll
+D:\Strutture Dati\Librerie\CBinaryTreeLibrary\CBinaryTreeLibrary\bin\Debug\net8.0\CQueueLibrary.pdb
+D:\Strutture Dati\Librerie\CBinaryTreeLibrary\CBinaryTreeLibrary\bin\Debug\net8.0\CStackLibrary.pdb
+D:\Strutture Dati\Librerie\CBinaryTreeLibrary\CBinaryTreeLibrary\obj\Debug\net8.0\CBinaryTreeLibrary.csproj.AssemblyReference.cache
+D:\Strutture Dati\Librerie\CBinaryTreeLibrary\CBinaryTreeLibrary\obj\Debug\net8.0\CBinaryTreeLibrary.GeneratedMSBuildEditorConfig.editorconfig
+D:\Strutture Dati\Librerie\CBinaryTreeLibrary\CBinaryTreeLibrary\obj\Debug\net8.0\CBinaryTreeLibrary.AssemblyInfoInputs.cache
+D:\Strutture Dati\Librerie\CBinaryTreeLibrary\CBinaryTreeLibrary\obj\Debug\net8.0\CBinaryTreeLibrary.AssemblyInfo.cs
+D:\Strutture Dati\Librerie\CBinaryTreeLibrary\CBinaryTreeLibrary\obj\Debug\net8.0\CBinaryTreeLibrary.csproj.CoreCompileInputs.cache
+D:\Strutture Dati\Librerie\CBinaryTreeLibrary\CBinaryTreeLibrary\obj\Debug\net8.0\CBinaryT.0673AB5B.Up2Date
+D:\Strutture Dati\Librerie\CBinaryTreeLibrary\CBinaryTreeLibrary\obj\Debug\net8.0\CBinaryTreeLibrary.dll
+D:\Strutture Dati\Librerie\CBinaryTreeLibrary\CBinaryTreeLibrary\obj\Debug\net8.0\refint\CBinaryTreeLibrary.dll
+D:\Strutture Dati\Librerie\CBinaryTreeLibrary\CBinaryTreeLibrary\obj\Debug\net8.0\CBinaryTreeLibrary.pdb
+D:\Strutture Dati\Librerie\CBinaryTreeLibrary\CBinaryTreeLibrary\obj\Debug\net8.0\ref\CBinaryTreeLibrary.dll
